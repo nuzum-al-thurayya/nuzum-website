@@ -177,7 +177,7 @@ button,input,select,textarea{font:inherit;color:inherit}
 /* ابنِ وتملّك */
 .own{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(30px,5vw,80px);align-items:center}
 .own .lead{margin-top:18px}
-.own .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.own .btns,.prod .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
 .deal{position:relative;border:1px solid var(--line-d);border-radius:var(--r-lg);padding:clamp(22px,3vw,40px);background:linear-gradient(160deg,rgba(58,63,147,.55),rgba(22,23,77,.4))}
 .deal .in{display:flex;flex-wrap:wrap;gap:10px}
 .chip{display:inline-flex;align-items:center;gap:.6em;padding:9px 18px;border-radius:999px;background:rgba(228,244,254,.09);border:1px solid var(--line-d);font-size:1rem}

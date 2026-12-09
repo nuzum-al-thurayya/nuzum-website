@@ -193,7 +193,7 @@
     });
 
     /* اختيار الخدمة تلقائياً حين يصل الزائر من صفحة خدمة برابط مثل /?service=ad-campaigns#contact */
-    var map = { 'website-design': 'تصميم موقع إلكتروني', 'ecommerce': 'متجر إلكتروني', 'platforms': 'برمجة منصة إلكترونية', 'mobile-apps': 'تطبيق جوال', 'website-management': 'إدارة المواقع والمتاجر', 'ad-campaigns': 'إدارة الحملات الإعلانية', 'brand-identity': 'اسم وهوية لبرنامج أو موقع', 'content': 'محتوى أو تصوير لبرنامج أو موقع', 'build-and-own': 'باقة «ابنِ وتملّك»' };
+    var map = { 'website-design': 'تصميم موقع إلكتروني', 'ecommerce': 'متجر إلكتروني', 'platforms': 'برمجة منصة إلكترونية', 'mobile-apps': 'تطبيق جوال', 'website-management': 'إدارة المواقع والمتاجر', 'ad-campaigns': 'إدارة الحملات الإعلانية', 'brand-identity': 'اسم وهوية لبرنامج أو موقع', 'content': 'محتوى أو تصوير لبرنامج أو موقع', 'build-and-own': 'باقة «ابنِ وتملّك»', 'mithaq': 'منصة ميثاق لمكاتب المحاماة' };
     var m = /[?&]service=([a-z-]+)/.exec(location.search);
     if (m && map[m[1]]) {
       for (var i = 0; i < svcI.options.length; i++) { if (svcI.options[i].text === map[m[1]]) { svcI.selectedIndex = i; break; } }
